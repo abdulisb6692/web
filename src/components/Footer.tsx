@@ -56,7 +56,7 @@ const Footer: React.FC = () => {
           <button className="back-to-top" onClick={handleBackToTop}>
             Back to top ↑
           </button>
-          <p className="copyright">© Copyright 2023 Abdul Mabood</p>
+          <p className="copyright">© Copyright 2025 Abdul Mabood</p>
         </div>
       </div>
     </footer>
